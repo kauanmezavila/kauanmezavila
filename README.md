@@ -84,11 +84,11 @@ Some of the systems and experiments I've built or worked on:
 | Project                                                           | Description                                                      |
 | ----------------------------------------------------------------- | ---------------------------------------------------------------- |
 | [tiny-agents](https://github.com/kauanmezavila/tiny-agents)       | A framework in Python for building agents and harnesses          |
-| [Harbor](https://github.com/kauanmezavila/harbor)                 | Experimental system focused on code packaging and compatibility  |
-| [BCBS-NetHunter](https://github.com/kauanmezavila/BCBS-NetHunter) | Experimental mobile/Linux environment inspired by Kali NetHunter |
-| [Peloponeso](https://github.com/kauanmezavila/peloponeso)         | Free, Open-Source, usersharing-friendly libray                   |
+| [cgprism](https://github.com/kauanmezavila/cgprism)               | The local interface for AI management                            |
+| [harbor](https://github.com/kauanmezavila/harbor)                 | Experimental system focused on code packaging and compatibility  |
+| [megupy](https://github.com/kauanmezavila/megupy)                 | A simple api differ with cron jobs and email alerts              |
+| [peloponeso](https://github.com/kauanmezavila/peloponeso)         | Free, Open-Source, usersharing-friendly libray                   |
 | [resenhudo](https://github.com/kauanmezavila/resenhudo)           | A simple trigger bot for Discord                                 |
-| [my-first-vm](https://github.com/kauanmezavila/my-first-vm)       | Educational virtual machine experiment                           |
 
 > Most of my projects are experiments designed to answer a question, explore a system, or turn an idea into something executable.
 
