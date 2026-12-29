@@ -1,6 +1,6 @@
 # Kauan Mezavila
 
-> **Software Engineer in Progress · Backend · Systems · AI · Research & Build**
+> **Software Engineer**
 
 I'm **Kauan Mezavila**, a software engineer in progress focused on understanding, designing, and building software systems from the ground up.
 
@@ -85,10 +85,10 @@ Some of the systems and experiments I've built or worked on:
 | ----------------------------------------------------------------- | ---------------------------------------------------------------- |
 | [tiny-agents](https://github.com/kauanmezavila/tiny-agents)       | A framework in Python for building agents and harnesses          |
 | [cgprism](https://github.com/kauanmezavila/cgprism)               | The local interface for AI management                            |
-| [harbor](https://github.com/kauanmezavila/harbor)                 | Experimental system focused on code packaging and compatibility  |
 | [megupy](https://github.com/kauanmezavila/megupy)                 | A simple api differ with cron jobs and email alerts              |
+| [harbor](https://github.com/kauanmezavila/harbor)                 | Experimental system focused on code packaging and compatibility  |
+| [shipju](https://github.com/kauanmezavila/shipju)                 | A simple changelog builder                                       |
 | [peloponeso](https://github.com/kauanmezavila/peloponeso)         | Free, Open-Source, usersharing-friendly libray                   |
-| [resenhudo](https://github.com/kauanmezavila/resenhudo)           | A simple trigger bot for Discord                                 |
 
 > Most of my projects are experiments designed to answer a question, explore a system, or turn an idea into something executable.
 
